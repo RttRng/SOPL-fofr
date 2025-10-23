@@ -1,0 +1,278 @@
+[gd_scene load_steps=18 format=3 uid="uid://ceb7l0ykmockp"]
+
+[ext_resource type="Script" uid="uid://djv31prot8cdc" path="res://main_menu.gd" id="1_06t4h"]
+[ext_resource type="VideoStream" uid="uid://blh10ylq5arux" path="res://menu_loop.ogv" id="2_7vrkn"]
+[ext_resource type="Texture2D" uid="uid://ucyion62avcc" path="res://assets/PS5_Circle.png" id="2_glbon"]
+[ext_resource type="AudioStream" uid="uid://d3v0u5wy7k8bf" path="res://sfx/Menu.wav" id="3_fu7sn"]
+[ext_resource type="Texture2D" uid="uid://dwnj6w84mtvpd" path="res://assets/PS5_Cross.png" id="3_nlkkf"]
+[ext_resource type="Texture2D" uid="uid://c1u3frwdiykkr" path="res://assets/Arrow_Down_Key_Dark.png" id="6_8u0te"]
+[ext_resource type="Texture2D" uid="uid://of54fnof5sbp" path="res://assets/PS5_L2.png" id="7_oiatc"]
+[ext_resource type="Texture2D" uid="uid://bt0k1tyvu3ym5" path="res://assets/Arrow_Up_Key_Dark.png" id="8_mg3m2"]
+[ext_resource type="Texture2D" uid="uid://c2cgsxovwoqtp" path="res://assets/Space_Key_Dark.png" id="9_ojb7r"]
+[ext_resource type="Texture2D" uid="uid://4wq1xq3qow22" path="res://assets/C_Key_Dark.png" id="10_e5qqf"]
+[ext_resource type="Texture2D" uid="uid://h5r3nqt88dst" path="res://assets/Shift_Key_Dark.png" id="11_7bbuq"]
+[ext_resource type="Texture2D" uid="uid://b5hxvi2v15h08" path="res://assets/Arrow_Left_Key_Dark.png" id="12_saq78"]
+[ext_resource type="Texture2D" uid="uid://b6t1hgqa4i67w" path="res://assets/Arrow_Right_Key_Dark.png" id="13_8uw0o"]
+[ext_resource type="Texture2D" uid="uid://bymxw187fty7j" path="res://assets/PS5_R2.png" id="14_ql5ya"]
+[ext_resource type="Texture2D" uid="uid://b521l1mto8tup" path="res://assets/PS5_Triangle.png" id="15_ka3nr"]
+[ext_resource type="Texture2D" uid="uid://dvka6ocgqqk4y" path="res://assets/PS5_Square.png" id="16_48knj"]
+[ext_resource type="Texture2D" uid="uid://c8ip7itjw4245" path="res://assets/PS5_Left_Stick.png" id="17_m2y5l"]
+
+[node name="Control" type="Control"]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 13.0
+offset_top = 6.0
+offset_right = 13.0
+offset_bottom = 6.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_06t4h")
+metadata/_edit_lock_ = true
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 0
+offset_left = 67.0
+offset_top = 580.0
+offset_right = 207.0
+offset_bottom = 630.0
+text = "Start"
+
+[node name="Cancel" type="TextureRect" parent="."]
+visible = false
+layout_mode = 0
+offset_top = 642.0
+offset_right = 100.0
+offset_bottom = 742.0
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("2_glbon")
+
+[node name="Accept" type="TextureRect" parent="."]
+visible = false
+layout_mode = 0
+offset_left = -2.0
+offset_top = 576.0
+offset_right = 98.0
+offset_bottom = 676.0
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("3_nlkkf")
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="."]
+z_index = -10
+layout_mode = 0
+offset_left = -2.9999995
+offset_top = -5.0
+offset_right = 1917.0
+offset_bottom = 1075.0
+scale = Vector2(0.67, 0.67)
+mouse_filter = 2
+stream = ExtResource("2_7vrkn")
+volume_db = -80.0
+autoplay = true
+loop = true
+metadata/_edit_lock_ = true
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_fu7sn")
+autoplay = true
+
+[node name="Button2" type="Button" parent="."]
+layout_mode = 0
+offset_left = 68.0
+offset_top = 647.0
+offset_right = 208.0
+offset_bottom = 697.0
+text = "Konec
+"
+
+[node name="Down" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 1187.0
+offset_top = 493.0
+offset_right = 1287.0
+offset_bottom = 593.0
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("6_8u0te")
+
+[node name="Brake" type="Label" parent="."]
+layout_mode = 0
+offset_left = 1057.0
+offset_top = 509.00006
+offset_right = 1102.0
+offset_bottom = 532.00006
+scale = Vector2(1.4539118, 1.3842565)
+text = "Brzda"
+
+[node name="LT" type="TextureRect" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 1188.0
+offset_top = 493.0
+offset_right = 1288.0
+offset_bottom = 593.0
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("7_oiatc")
+
+[node name="Gas" type="Label" parent="."]
+layout_mode = 0
+offset_left = 1068.0
+offset_top = 272.0
+offset_right = 1108.0
+offset_bottom = 295.0
+scale = Vector2(1.4539119, 1.3842566)
+text = "Plyn"
+
+[node name="Up" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 1186.0
+offset_top = 263.0
+offset_right = 1286.0
+offset_bottom = 363.0
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("8_mg3m2")
+
+[node name="Handbrake" type="Label" parent="."]
+layout_mode = 0
+offset_left = 1029.0
+offset_top = 348.00003
+offset_right = 1120.0
+offset_bottom = 371.00003
+scale = Vector2(1.4539118, 1.3842565)
+text = "Ruční brzda"
+
+[node name="Space" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 1187.0
+offset_top = 332.0
+offset_right = 1287.0
+offset_bottom = 432.0
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("9_ojb7r")
+
+[node name="Cam" type="Label" parent="."]
+layout_mode = 0
+offset_left = 1004.0
+offset_top = 662.0
+offset_right = 1121.0
+offset_bottom = 685.0
+scale = Vector2(1.4539118, 1.3842565)
+text = "Pohled kamery"
+
+[node name="C" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 1183.0
+offset_top = 644.0
+offset_right = 1283.0
+offset_bottom = 744.0
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("10_e5qqf")
+
+[node name="Honk" type="Label" parent="."]
+layout_mode = 0
+offset_left = 1046.0
+offset_top = 586.0
+offset_right = 1107.0
+offset_bottom = 609.0
+scale = Vector2(1.4539118, 1.3842565)
+text = "Klakson"
+
+[node name="Shift" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 1181.0
+offset_top = 572.0
+offset_right = 1281.0
+offset_bottom = 672.0
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("11_7bbuq")
+
+[node name="Steer" type="Label" parent="."]
+layout_mode = 0
+offset_left = 1051.0
+offset_top = 426.00003
+offset_right = 1101.0
+offset_bottom = 449.00003
+scale = Vector2(1.4539119, 1.3842566)
+text = "Volant"
+
+[node name="Left" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 1164.0
+offset_top = 411.0
+offset_right = 1264.0
+offset_bottom = 511.0
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("12_saq78")
+
+[node name="Right" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 1208.0
+offset_top = 411.00003
+offset_right = 1308.0
+offset_bottom = 511.00003
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("13_8uw0o")
+
+[node name="RT" type="TextureRect" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 1183.0
+offset_top = 259.0
+offset_right = 1283.0
+offset_bottom = 359.0
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("14_ql5ya")
+
+[node name="Circle" type="TextureRect" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 1187.0
+offset_top = 333.0
+offset_right = 1287.0
+offset_bottom = 433.0
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("2_glbon")
+
+[node name="Triangle" type="TextureRect" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 1181.0
+offset_top = 646.0
+offset_right = 1281.0
+offset_bottom = 746.0
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("15_ka3nr")
+
+[node name="Square" type="TextureRect" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 1182.2
+offset_top = 573.00006
+offset_right = 1282.2
+offset_bottom = 673.00006
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("16_48knj")
+
+[node name="Lstick" type="TextureRect" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 1186.0
+offset_top = 409.00003
+offset_right = 1286.0
+offset_bottom = 509.00003
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("17_m2y5l")
+
+[node name="Panel" type="Panel" parent="."]
+z_index = -2
+layout_mode = 0
+offset_left = 996.0
+offset_top = 233.0
+offset_right = 1274.0
+offset_bottom = 719.0
+metadata/_edit_lock_ = true
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]

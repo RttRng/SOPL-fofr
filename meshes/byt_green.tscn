@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://2eyfteibpope"]
+
+[ext_resource type="PackedScene" uid="uid://d2jqs2ina00e1" path="res://packs/byt_green.glb" id="1_ucrpm"]
+[ext_resource type="ArrayMesh" uid="uid://chw66qyxh5jox" path="res://meshes/byt_green.tres" id="2_16ib4"]
+
+[node name="byt_green" instance=ExtResource("1_ucrpm")]
+
+[node name="Building_Sky_small_color03" parent="." index="0"]
+mesh = ExtResource("2_16ib4")

@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://bcc4hdbht8djt"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fbp3p"]
+size = Vector3(0.5, 1, 1)
+
+[node name="Area3D" type="Area3D" groups=["wheel"]]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_fbp3p")
+debug_color = Color(0.1934126, 0.64201325, 0, 0.41960785)
